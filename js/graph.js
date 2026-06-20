@@ -1,5 +1,5 @@
 // Canvas 렌더링 — "어떻게 그릴지"만 담당. 데이터는 model에서 가져옴.
-import { profit, maxProfit } from './model.js';
+import { profit, maxProfit, optimalPrice } from './model.js';
 
 export function createGraph(canvas, params) {
   const ctx = canvas.getContext('2d');
@@ -57,7 +57,7 @@ export function createGraph(canvas, params) {
   }
 
   function drawVertex() {
-    const P = (params.a + params.b * params.c) / (2 * params.b);
+    const P = optimalPrice(params);
     const x = sx(P), y = sy(profit(P, params));
     ctx.setLineDash([4, 4]);
     ctx.strokeStyle = '#16a34a';
