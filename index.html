@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이차함수 가격 최적화 시뮬레이터</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">공통수학 1 · 이차함수와 그래프 · 산업공학 탐구</p>
+    <h1>가격을 얼마로 정해야 이익이 최대일까?</h1>
+    <p class="lead">카페 사장이 음료 가격을 고민합니다. 너무 비싸면 안 팔리고, 너무 싸면 남는 게 없습니다.
+      <strong>이익을 이차함수로 모델링</strong>해 최적의 가격을 찾아봅시다.</p>
+  </header>
+
+  <main>
+    <!-- 시뮬레이터 -->
+    <section class="card" id="simulator">
+      <h2>① 최적화 시뮬레이터</h2>
+      <div class="sim-grid">
+        <div class="graph-wrap">
+          <canvas id="graph" aria-label="가격에 따른 이익 그래프"></canvas>
+        </div>
+        <div class="panel">
+          <label class="control">
+            <span>가격</span>
+            <input type="range" id="price" />
+          </label>
+          <button id="optimalBtn" class="btn">🎯 최적 가격 찾기</button>
+          <dl class="readout">
+            <div><dt>현재 가격</dt><dd id="outPrice">–</dd></div>
+            <div><dt>예상 판매량</dt><dd id="outQty">–</dd></div>
+            <div><dt>예상 이익</dt><dd id="outProfit">–</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 수학 유도 -->
+    <section class="card" id="derivation">
+      <h2>② 수학적 유도</h2>
+      <div id="derivation-steps"></div>
+    </section>
+
+    <!-- 탐구 결론 -->
+    <section class="card" id="conclusion">
+      <h2>③ 탐구 결론</h2>
+      <div id="conclusion-body"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>공통수학 1 · 이차함수와 그래프 · 고1 세특 탐구 프로젝트</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
