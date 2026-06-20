@@ -1,0 +1,10 @@
+{
+  "name": "quadratic-optimization-simulator",
+  "version": "1.0.0",
+  "description": "이차함수 가격 최적화 시뮬레이터 (공통수학1 · 이차함수와 그래프)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test js/"
+  }
+}
