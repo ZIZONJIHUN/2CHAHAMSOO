@@ -45,7 +45,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test js/"
+    "test": "node --test js/*.test.mjs"
   }
 }
 ```
